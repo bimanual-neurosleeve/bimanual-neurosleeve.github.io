@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta name="description"
+        content="Bimanual High-Density EMG Control for In-Home Mobile Manipulation by a User with Quadriplegia. We introduce the first system enabling a user with quadriplegia to control a mobile manipulator in their own home using bimanual HDEMG forearm sleeves.">
+  <meta name="keywords" content="HDEMG, EMG, quadriplegia, assistive robotics, mobile manipulation, shared autonomy, teleoperation">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bimanual High-Density EMG Control for In-Home Mobile Manipulation</title>
+
+  <link href="https://fonts.googleapis.com/css?family=Google+Sans|Noto+Sans|Castoro"
+        rel="stylesheet">
+
+  <link rel="stylesheet" href="./static/css/bulma.min.css">
+  <link rel="stylesheet" href="./static/css/bulma-carousel.min.css">
+  <link rel="stylesheet" href="./static/css/bulma-slider.min.css">
+  <link rel="stylesheet" href="./static/css/fontawesome.all.min.css">
+  <link rel="stylesheet"
+        href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
+  <link rel="stylesheet" href="./static/css/index.css">
+  <!-- <link rel="icon" href="./static/images/favicon.svg"> -->
+
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+  <script defer src="./static/js/fontawesome.all.min.js"></script>
+  <script src="./static/js/bulma-carousel.min.js"></script>
+  <script src="./static/js/bulma-slider.min.js"></script>
+  <script src="./static/js/index.js"></script>
+</head>
+<body>
+
+
+<section class="hero">
+  <div class="hero-body">
+    <div class="container is-max-desktop">
+      <div class="columns is-centered">
+        <div class="column has-text-centered">
+          <h1 class="title is-1 publication-title">Bimanual High-Density EMG Control for In-Home Mobile Manipulation by a User with Quadriplegia</h1>
+          <div class="is-size-5 publication-authors">
+            <span class="author-block">Anonymous Authors</span>
+          </div>
+
+          <div class="is-size-5 publication-authors">
+            <span class="author-block">Under Review</span>
+          </div>
+
+          <div class="column has-text-centered">
+            <div class="publication-links">
+              <!-- PDF Link. -->
+              <span class="link-block">
+                <a href="./static/paper.pdf"
+                   class="external-link button is-normal is-rounded is-dark">
+                  <span class="icon">
+                      <i class="fas fa-file-pdf"></i>
+                  </span>
+                  <span>Paper</span>
+                </a>
+              </span>
+              <!-- Appendix Link. -->
+              <span class="link-block">
+                <a href="./static/appendix.pdf"
+                   class="external-link button is-normal is-rounded is-dark">
+                  <span class="icon">
+                      <i class="fas fa-file-pdf"></i>
+                  </span>
+                  <span>Appendix</span>
+                </a>
+              </span>
+              <!-- Video Link. -->
+              <span class="link-block">
+                <a href="#video-section"
+                   class="external-link button is-normal is-rounded is-dark">
+                  <span class="icon">
+                      <i class="fab fa-youtube"></i>
+                  </span>
+                  <span>Video</span>
+                </a>
+              </span>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Teaser video. -->
+<section class="hero teaser">
+  <div class="container is-max-desktop">
+    <div class="hero-body">
+      <video id="teaser" autoplay muted loop playsinline width="100%">
+        <source src="./static/videos/teaser-loop.mp4"
+                type="video/mp4">
+      </video>
+      <h2 class="subtitle has-text-centered">
+        A user with quadriplegia controls a mobile manipulator in their home using bimanual
+        high-density EMG forearm sleeves, performing daily living tasks over a twelve-day study.
+      </h2>
+    </div>
+  </div>
+</section>
+<!--/ Teaser video. -->
+
+
+<!-- Task video carousel (commented out until individual task videos are available)
+<section class="hero is-light is-small">
+  <div class="hero-body">
+    <div class="container">
+      <div id="results-carousel" class="carousel results-carousel">
+        <div class="item item-cup">
+          <video poster="" id="cup" autoplay controls muted loop playsinline height="100%">
+            <source src="./static/videos/cup.mp4"
+                    type="video/mp4">
+          </video>
+        </div>
+        <div class="item item-lid">
+          <video poster="" id="lid" autoplay controls muted loop playsinline height="100%">
+            <source src="./static/videos/lid-on-cup.mp4"
+                    type="video/mp4">
+          </video>
+        </div>
+        <div class="item item-towel-wipe">
+          <video poster="" id="towel-wipe" autoplay controls muted loop playsinline height="100%">
+            <source src="./static/videos/towel-wipe-table.mp4"
+                    type="video/mp4">
+          </video>
+        </div>
+        <div class="item item-energy-drink">
+          <video poster="" id="energy-drink" autoplay controls muted loop playsinline height="100%">
+            <source src="./static/videos/energy-drink-kitchen.mp4"
+                    type="video/mp4">
+          </video>
+        </div>
+        <div class="item item-scratch">
+          <video poster="" id="scratch" autoplay controls muted loop playsinline height="100%">
+            <source src="./static/videos/scratch-shoulder.mp4"
+                    type="video/mp4">
+          </video>
+        </div>
+        <div class="item item-towel-face">
+          <video poster="" id="towel-face" autoplay controls muted loop playsinline height="100%">
+            <source src="./static/videos/towel-wipe-face.mp4"
+                    type="video/mp4">
+          </video>
+        </div>
+        <div class="item item-towel-user">
+          <video poster="" id="towel-user" autoplay controls muted loop playsinline height="100%">
+            <source src="./static/videos/towel-to-user.mp4"
+                    type="video/mp4">
+          </video>
+        </div>
+        <div class="item item-aquarium">
+          <video poster="" id="aquarium" autoplay controls muted loop playsinline height="100%">
+            <source src="./static/videos/aquarium-photo.mp4"
+                    type="video/mp4">
+          </video>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+/Task video carousel. -->
+
+
+<section class="section">
+  <div class="container is-max-desktop">
+    <!-- Abstract. -->
+    <div class="columns is-centered has-text-centered">
+      <div class="column is-four-fifths">
+        <h2 class="title is-3">Abstract</h2>
+        <div class="content has-text-justified">
+          <p>
+            Mobile manipulators in the home can enable people with cSCI to perform daily physical
+            household tasks that they could not otherwise do themselves. However, paralysis in these
+            users often limits access to traditional robot control interfaces such as joysticks or
+            keyboards. In this work, we introduce and deploy the first system that enables a user
+            with quadriplegia to control a mobile manipulator in their own home using bimanual
+            high-density electromyography (HDEMG).
+          </p>
+          <p>
+            We develop a pair of custom, fabric-integrated HDEMG forearm sleeves, worn on both arms,
+            that capture residual neuromotor activity from clinically paralyzed degrees of freedom
+            and support real-time gesture-based robot control. Second, by integrating vision,
+            language, and motion planning modules, we introduce a shared autonomy framework that
+            supports robust and user-driven teleoperation, with particular benefits for
+            navigation-intensive tasks in home environments.
+          </p>
+          <p>
+            Finally, to demonstrate the system in the wild, we present a twelve-day in-home user
+            study evaluating real-time use of the wearable EMG interface for daily robot control.
+            Together, these system components enable effective robot control for performing activities
+            of daily living (ADLs) and other household tasks in a real home environment.
+          </p>
+        </div>
+      </div>
+    </div>
+    <!--/ Abstract. -->
+
+    <!-- Paper video. -->
+    <div class="columns is-centered has-text-centered" id="video-section">
+      <div class="column is-four-fifths">
+        <h2 class="title is-3">Video</h2>
+        <div class="content has-text-centered">
+          <video controls playsinline width="100%">
+            <source src="./static/videos/teaser.mp4" type="video/mp4">
+          </video>
+        </div>
+      </div>
+    </div>
+    <!--/ Paper video. -->
+  </div>
+</section>
+
+
+<!-- System Overview. -->
+<section class="section">
+  <div class="container is-max-desktop">
+    <div class="columns is-centered">
+      <div class="column is-full-width">
+        <h2 class="title is-3">System Overview</h2>
+        <div class="content has-text-justified">
+          <p>
+            Our system integrates an HDEMG-based gesture interface with a shared autonomy framework.
+            The user wears bimanual fabric-integrated HDEMG forearm sleeves, each containing 128
+            gold-plated electrodes arranged in an 8 &times; 16 grid. EMG signals are classified on
+            each forearm to infer user intent without requiring overt hand motion, and mapped to
+            robot actions across three control modes: Arm and Drive, Arm and Gripper, and Wrist.
+          </p>
+        </div>
+        <div class="content has-text-centered">
+          <img src="./static/images/system-overview.jpg" alt="System overview showing the HDEMG sensing, classification, and robot control pipeline." style="max-width: 100%;"/>
+        </div>
+      </div>
+    </div>
+
+    <!-- Wearable Sleeve. -->
+    <div class="columns is-centered">
+      <div class="column is-full-width">
+        <h2 class="title is-3">Wearable HDEMG Sleeve</h2>
+        <div class="content has-text-justified">
+          <p>
+            We introduce the first bimanual high-density EMG full-forearm sleeve integrated into a
+            fabric wearable for robot control. The sleeve is constructed using a textile substrate
+            sewn using a standard sewing machine, into which a flexible printed circuit board (PCB)
+            is integrated. Each sleeve contains 128 surface electrodes per arm, providing dense
+            spatial coverage across the forearm for high-resolution sensing of residual neuromotor
+            activity while maintaining a low-profile, wearable form factor.
+          </p>
+        </div>
+        <div class="content has-text-centered">
+          <img src="./static/images/sleeve.jpg" alt="HDEMG sleeve construction: flex PCB soldered to electrodes, sewn into spandex fabric forearm sleeve." style="max-width: 80%;"/>
+        </div>
+      </div>
+    </div>
+    <!--/ Wearable Sleeve. -->
+
+    <!-- Gestures and Control Modes. -->
+    <div class="columns is-centered">
+      <div class="column is-full-width">
+        <h2 class="title is-3">Gestures and Control Modes</h2>
+        <div class="content has-text-justified">
+          <p>
+            The gesture-based interface was personalized to the user's residual forearm EMG patterns.
+            The left hand uses five gestures (palm up, wrist back, rest, wrist forward, palm down)
+            and the right hand uses three gestures (palm up, rest, wrist back), reflecting
+            asymmetries in the user's residual neuromotor activity. Gestures are mapped to robot
+            movements in three control modes: Arm and Drive, Arm and Gripper, and Wrist.
+          </p>
+        </div>
+        <div class="columns is-centered">
+          <div class="column has-text-centered">
+            <img src="./static/images/gestures.jpg" alt="Gestures used for robot control on both hands." style="max-width: 45%;"/>
+          </div>
+        </div>
+        <div class="columns is-centered">
+          <div class="column has-text-centered">
+            <img src="./static/images/mode-mappings.jpg" alt="Gesture-to-robot-motion mappings across three control modes." style="max-width: 100%;"/>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!--/ Gestures and Control Modes. -->
+
+    <!-- Shared Autonomy. -->
+    <div class="columns is-centered">
+      <div class="column is-full-width">
+        <h2 class="title is-3">Shared Autonomy</h2>
+        <div class="content has-text-justified">
+          <p>
+            Shared autonomy modules assist with object alignment, room-level navigation, and
+            collision avoidance during in-home teleoperation. These modules provide assistance for
+            coarse spatial alignment and navigation while preserving user authority.
+          </p>
+        </div>
+
+        <div class="content has-text-centered">
+          <img src="./static/images/shared-autonomy-modules.jpg" alt="Three shared autonomy modules: automatic object alignment, room navigation, and LiDAR-based collision avoidance." style="max-width: 100%;"/>
+        </div>
+      </div>
+    </div>
+    <!--/ Shared Autonomy. -->
+
+    <!-- In-Home Study. -->
+    <div class="columns is-centered">
+      <div class="column is-full-width">
+        <h2 class="title is-3">Twelve-Day In-Home Study</h2>
+        <div class="content has-text-justified">
+          <p>
+            We conducted a twelve-day in-home study with a user with C5 cSCI and clinically complete
+            motor and sensory quadriplegia. The study began with a five-day exploratory phase focused
+            on collecting EMG data and training real-time gesture classifiers, followed by a
+            seven-day standardized study phase. Across the deployment, the user performed a diverse
+            set of tasks, including drinking, opening doors, wiping surfaces, retrieving objects,
+            and positioning a tablet to take photos of an aquarium.
+          </p>
+        </div>
+        <!-- Task images to be added later -->
+      </div>
+    </div>
+    <!--/ In-Home Study. -->
+
+    <!-- Results. -->
+    <div class="columns is-centered">
+      <div class="column is-full-width">
+        <h2 class="title is-3">Results</h2>
+        <div class="content has-text-justified">
+          <p>
+            The user performed 11 distinct tasks (8 during the finalized seven-day phase), with task
+            completion times ranging from 124&ndash;754 seconds. Task completion time for the cup
+            task decreased by approximately 33 s/day under pure teleoperation. When auto-alignment
+            was enabled, task completion time decreased by approximately 55 s/day, and the standard
+            deviation of task completion time was 2.3&times; lower than with pure teleoperation.
+          </p>
+          <p>
+            EMG gesture classification achieved an average test accuracy of 90.9% (&plusmn;5.3%) for
+            the left hand and 98.0% (&plusmn;2.0%) for the right hand. SUS usability scores remained
+            above the average usability threshold (68) on all but one day. Both SUS and NASA-TLX
+            exhibited favorable trends over repeated use, with increasing perceived usability and
+            decreasing workload across days.
+          </p>
+        </div>
+        <!-- Add result plot images here as task-times.jpg, classification-accuracy.jpg, sus-workload.jpg -->
+      </div>
+    </div>
+    <!--/ Results. -->
+
+  </div>
+</section>
+
+
+<!-- BibTeX section to be added after publication -->
+
+
+<footer class="footer">
+  <div class="container">
+    <div class="content has-text-centered">
+      <a class="icon-link" href="./static/paper.pdf">
+        <i class="fas fa-file-pdf"></i>
+      </a>
+    </div>
+    <div class="columns is-centered">
+      <div class="column is-8">
+        <div class="content">
+          <p>
+            This website template is borrowed from <a
+              href="https://github.com/nerfies/nerfies.github.io">Nerfies</a> and is licensed under a <a rel="license"
+                                                href="http://creativecommons.org/licenses/by-sa/4.0/">Creative
+            Commons Attribution-ShareAlike 4.0 International License</a>.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
